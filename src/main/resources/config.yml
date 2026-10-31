@@ -1,0 +1,47 @@
+# --- General ---
+debug: false
+auto-sync-on-join: true
+auto-sync-on-link: true
+sync-delay-ticks: 5
+
+# --- Integrations ---
+plugins:
+  factionsuuid:
+    enabled: true
+    auto-link: false
+    permission-override: false
+  kingdomsx:
+    enabled: true
+    auto-link: false
+    permission-override: true
+  simpleclans:
+    enabled: true
+    auto-link: false
+    permission-override: false
+  mcteams:
+    enabled: false
+    auto-link: false
+    permission-override: false
+
+# --- Sync Settings ---
+sync:
+  on-bento-team-join:
+    add-to-external: true
+    notify: false
+  on-bento-team-leave:
+    remove-from-external: true
+    notify: false
+  on-external-team-join:
+    add-to-bento-island: true
+    set-rank: "MEMBER"
+  on-external-team-leave:
+    remove-from-bento-island: true
+    notify: false
+
+# --- Messages ---
+messages:
+  linked: "&a¡Isla vinculada al equipo &e{TEAM}&a!"
+  unlinked: "&cIsla desvinculada del equipo."
+  sync-complete: "&7Sincronización completada: &e{ADDED}&a añadidos, &c{REMOVED}&a eliminados."
+  no-permission: "&cNo tienes permiso para hacer eso."
+  external-not-found: "&cEquipo externo no encontrado."

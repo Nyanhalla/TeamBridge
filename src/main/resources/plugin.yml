@@ -1,0 +1,31 @@
+name: TeamBridge
+version: 1.0.0
+main: com.nyanhalla.teambridge.TeamBridge
+api-version: "1.20"
+depend: [BentoBox]
+softdepend:
+  - FactionsUUID
+  - KingdomsX
+  - SimpleClans
+  - McTeams
+commands:
+  tbridge:
+    description: TeamBridge main command
+    aliases: [tb]
+    usage: /<command> <link|unlink|info|sync|reload>
+permissions:
+  teambridge.command.link:
+    description: Allows linking islands to external teams
+    default: true
+  teambridge.command.unlink:
+    description: Allows unlinking islands from external teams
+    default: true
+  teambridge.command.info:
+    description: Allows viewing link info
+    default: true
+  teambridge.command.sync:
+    description: Allows forcing sync
+    default: true
+  teambridge.admin:
+    description: Allows reload and debug commands
+    default: op
